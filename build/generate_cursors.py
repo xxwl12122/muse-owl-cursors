@@ -202,7 +202,7 @@ def normal_arrow_body(scale: float = 1.0, with_dangles: bool = True) -> str:
     return f'''<g transform="translate(16,16) scale({scale:.4f}) translate(-16,-16)">
       {dangles}
       {accent}
-      <path d="{d_outer}" fill="none" stroke="#FFFFFF" stroke-width="19" stroke-linejoin="round"/>
+      <path d="{d_outer}" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round"/>
       <path d="{d_outer}" fill="url(#bodyGrad)" stroke="#3A2418" stroke-width="11.0" stroke-linejoin="round"/>
       <path d="M 22,29 L 22,152 L 58,118 Z" fill="#FFFDF9"/>
       <path d="M 22,29 L 58,118 L 130,105 Z" fill="#C9AE94"/>
@@ -322,7 +322,7 @@ def svg_06_text() -> str:
     d = "M 86,32 L 106,24 L 128,42 L 150,24 L 170,32 L 155,51 L 137,54 L 137,202 L 166,210 L 166,230 L 90,230 L 90,210 L 119,202 L 119,54 L 101,51 Z"
     prism = "M 128,104 L 136,128 L 128,152 L 120,128 Z"
     return f'''<g filter="url(#drop)">
-      <path d="{d}" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round"/>
+      <path d="{d}" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round"/>
       <path d="{d}" fill="url(#bodyGrad)" stroke="#3A2418" stroke-width="8.5" stroke-linejoin="round"/>
       <path d="M 96,35 L 116,42 L 102,46 Z" fill="url(#earInner)"/>
       <path d="M 160,35 L 140,42 L 154,46 Z" fill="url(#earInner)"/>
