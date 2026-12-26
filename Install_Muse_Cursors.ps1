@@ -15,7 +15,7 @@ $ErrorActionPreference = "Stop"
 
 if (-not $Theme -and -not $Size -and -not $NoPrompt) {
     Write-Host ""
-    Write-Host "=== Muse Owl Cursors v1.0.0 安装向导 ===" -ForegroundColor Cyan
+    Write-Host "=== Muse Owl Cursors v1.2.1 安装向导 ===" -ForegroundColor Cyan
 
     Write-Host "第一步：请选择配色主题：" -ForegroundColor Yellow
     Write-Host "  [1] 奶白雪鸮 Cream（奶白羽色 + 加粗深可可描边 + 钴蓝 ∞ 发夹与暖灯，推荐）"
