@@ -80,7 +80,7 @@ def main() -> None:
     draw.text((70, 224), "Muse Owl", font=f_title, fill=(255, 255, 255, 255))
     draw.text((70, 290), "Cursors", font=f_title, fill=acc)
     draw.text((72, 372), "雪鸮居家形态 · 全 17 状态 4K 鼠标指针套装", font=f_sub, fill=(246, 244, 255, 255))
-    draw.text((72, 408), "Snowy Owl & Infinity Lantern HiDPI Cursor Pack (32–128px)", font=f_sub2, fill=(214, 212, 232, 255))
+    draw.text((72, 408), "Snowy Owl & Lantern HiDPI Cursor Pack (32–128px)", font=f_sub2, fill=(214, 212, 232, 255))
 
     chips = [
         ("17 全状态 · 4K 超清", (74, 466, 290, 508)),
