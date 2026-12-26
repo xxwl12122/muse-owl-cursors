@@ -189,7 +189,7 @@ def owl_ears(cx: float, cy: float, scale: float = 1.0, rot: float = 0.0) -> str:
 
 def normal_arrow_body(scale: float = 1.0, with_dangles: bool = True) -> str:
     d_outer = "M 16,16 L 16,168 L 58,128 L 94,186 L 122,170 L 87,113 L 146,110 Z"
-    accent = f'<g transform="translate(88,54) rotate(36)">{owl_ears(0, 0, scale=0.88)}</g>'
+    accent = f'<g transform="translate(88,61) rotate(36)">{owl_ears(0, 0, scale=0.83)}</g>'
     dangles = ""
     if with_dangles:
         dangles = f'''
